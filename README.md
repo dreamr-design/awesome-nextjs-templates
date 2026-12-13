@@ -46,6 +46,7 @@ A template gives you a finished website to start from: pick one, put in your own
 
 - [Andromeda Light](https://github.com/themefisher/andromeda-light-nextjs) - SaaS product site with a multi-author blog, its colors and fonts set in one config file.
 - [Bigspring Light](https://github.com/themefisher/bigspring-light-nextjs) - Agency or studio site with features, pricing, FAQ and blog pages.
+- [Bramblecut](https://github.com/dreamr-design/farm-csa-nextjs) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Mainline](https://github.com/shadcnblocks/mainline-nextjs-template) - Software product site with pricing, FAQ, contact and sign-in pages, and a matching Figma file.
 - [Next JS Landing Page Starter Template](https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template) - Single landing page in Tailwind CSS, with linting and SEO tags already set up.
 - [Nextplate](https://github.com/zeon-studio/nextplate) - General-purpose site with a multi-author blog, search, several languages and 15+ ready pages.
