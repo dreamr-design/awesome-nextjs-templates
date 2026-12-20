@@ -49,6 +49,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Bramblecut](https://github.com/dreamr-design/bramblecut-nextjs) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Brasswick](https://github.com/dreamr-design/brasswick-nextjs) - A specialty coffee roaster.
 - [Mainline](https://github.com/shadcnblocks/mainline-nextjs-template) - Software product site with pricing, FAQ, contact and sign-in pages, and a matching Figma file.
+- [Merrow](https://github.com/dreamr-design/merrow-nextjs) - A luxury real estate brokerage: listings, services, fees.
 - [Next JS Landing Page Starter Template](https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template) - Single landing page in Tailwind CSS, with linting and SEO tags already set up.
 - [Nextplate](https://github.com/zeon-studio/nextplate) - General-purpose site with a multi-author blog, search, several languages and 15+ ready pages.
 - [Solid](https://github.com/NextJSTemplates/solid-nextjs) - Software company site with tabbed features, pricing, a blog and login pages.
@@ -61,7 +62,9 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-nextjs) - An editorial flower studio: weekly subscriptions, events, and workshops.
 - [Next.js Ecommerce Template](https://github.com/MarcosCamara01/ecommerce-template) - Online store with product variants, a wishlist, Stripe checkout and an admin catalog.
+- [Sublevel](https://github.com/dreamr-design/sublevel-nextjs) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
