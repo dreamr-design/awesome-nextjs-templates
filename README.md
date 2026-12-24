@@ -52,6 +52,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Merrow](https://github.com/dreamr-design/merrow-nextjs) - A luxury real estate brokerage: listings, services, fees.
 - [Next JS Landing Page Starter Template](https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template) - Single landing page in Tailwind CSS, with linting and SEO tags already set up.
 - [Nextplate](https://github.com/zeon-studio/nextplate) - General-purpose site with a multi-author blog, search, several languages and 15+ ready pages.
+- [Otterlight](https://github.com/dreamr-design/otterlight-nextjs) - A modern dental clinic: calm, friendly, treatment plans.
 - [Solid](https://github.com/NextJSTemplates/solid-nextjs) - Software company site with tabbed features, pricing, a blog and login pages.
 - [Startup](https://github.com/NextJSTemplates/startup-nextjs) - Startup or SaaS business site with the usual company pages in a light and a dark version.
 - [TailNext](https://github.com/arthelokyo/tailnext) - Marketing site and MDX blog whose components come with Storybook and accessibility tests.
