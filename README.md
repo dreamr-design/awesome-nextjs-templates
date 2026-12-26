@@ -55,6 +55,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Otterlight](https://github.com/dreamr-design/otterlight-nextjs) - A modern dental clinic: calm, friendly, treatment plans.
 - [Solid](https://github.com/NextJSTemplates/solid-nextjs) - Software company site with tabbed features, pricing, a blog and login pages.
 - [Startup](https://github.com/NextJSTemplates/startup-nextjs) - Startup or SaaS business site with the usual company pages in a light and a dark version.
+- [Surgehall](https://github.com/dreamr-design/surgehall-nextjs) - A high-energy fitness studio: classes, coaching, memberships.
 - [TailNext](https://github.com/arthelokyo/tailnext) - Marketing site and MDX blog whose components come with Storybook and accessibility tests.
 
 ## Documentation
